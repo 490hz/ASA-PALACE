@@ -24,6 +24,7 @@
 
 ### Player
 - God Mode
+- Noclip
 
 ### World
 - Global Speed
