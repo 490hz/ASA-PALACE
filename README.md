@@ -24,10 +24,12 @@
 
 ### Player
 - God Mode
+- Auto Dodge
+- Auto Parry
 - Damage Multiplier
 - Always Crit
 - Infinite Ultimate
-- Infinite Stamina
+- Infinite Stamina (Player / Horse)
 - No Cooldown
 - Unlock All Characters
 - Max Psyche
@@ -37,17 +39,20 @@
 
 ### World
 - Global Speed
+- Gravity
 - Kill Aura
 - Mob Vacuum
 - Dumb Enemies
+- Auto Loot
 - Auto Skip Cutscenes
 - Auto Skip Dialogues
 - Instant Expose
 - Waypoint Teleport
+- Quest Teleport
 - Custom Teleport
 
 ### Visuals
-- ESP
+- ESP (Cheat / Enemies / Puzzle / ETC)
 - FOV Changer
 - Free Camera
 - Hide UI
