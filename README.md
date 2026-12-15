@@ -24,21 +24,42 @@
 
 ### Player
 - God Mode
+- Damage Multiplier
+- Always Crit
+- Infinite Ultimate
+- Infinite Stamina
+- No Cooldown
+- Unlock All Characters
+- Max Psyche
+- Movement Speed
+- Jump Height
 - Noclip
 
 ### World
 - Global Speed
+- Kill Aura
+- Mob Vacuum
+- Dumb Enemies
+- Auto Skip Cutscenes
+- Auto Skip Dialogues
+- Instant Expose
+- Waypoint Teleport
+- Custom Teleport
 
 ### Visuals
+- ESP
 - FOV Changer
+- Free Camera
+- Hide UI
+- Peeking
+- UID Changer
+- Status Bar
 - FPS Indicator
 - FPS Unlocker
-- Status Bar
 
 ### Misc
 - Custom Menu Font
 - Language
-
 
 ---
 
