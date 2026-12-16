@@ -24,14 +24,15 @@
 
 ### Player
 - God Mode
-- Auto Dodge
-- Auto Parry
 - Damage Multiplier
 - Always Crit
 - Infinite Ultimate
-- Infinite Stamina (Player / Horse)
+- Infinite Stamina
 - No Cooldown
 - Unlock All Characters
+- Best Motiv
+- Best Equipment
+- Max Talents
 - Max Psyche
 - Movement Speed
 - Jump Height
@@ -44,20 +45,24 @@
 - Mob Vacuum
 - Dumb Enemies
 - Auto Loot
+- Auto Puzzle
 - Auto Skip Cutscenes
 - Auto Skip Dialogues
 - Instant Expose
+- Crimson Gambit Always Win
 - Waypoint Teleport
+- Chest Teleport
 - Quest Teleport
 - Custom Teleport
 
 ### Visuals
-- ESP (Cheat / Enemies / Puzzle / ETC)
+- ESP
 - FOV Changer
 - Free Camera
 - Hide UI
 - Peeking
 - UID Changer
+- Horse Skin Unlocker
 - Status Bar
 - FPS Indicator
 - FPS Unlocker
@@ -65,6 +70,7 @@
 ### Misc
 - Custom Menu Font
 - Language
+- Reconnect
 
 ---
 
