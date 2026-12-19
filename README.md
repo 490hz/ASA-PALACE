@@ -24,6 +24,8 @@
 
 ### Player
 - God Mode
+- Auto Dodge
+- Auto Parry
 - Damage Multiplier
 - Always Crit
 - Infinite Ultimate
@@ -49,6 +51,7 @@
 - Auto Skip Cutscenes
 - Auto Skip Dialogues
 - Instant Expose
+- Coffee Shop Instant Win
 - Crimson Gambit Always Win
 - Waypoint Teleport
 - Chest Teleport
@@ -56,12 +59,13 @@
 - Custom Teleport
 
 ### Visuals
-- ESP
+- ESP (Chest, Enemies, Puzzle, NPCs, Destructibles, Other)
 - FOV Changer
 - Free Camera
 - Hide UI
 - Peeking
 - UID Changer
+- Character Skin Unlocker
 - Horse Skin Unlocker
 - Status Bar
 - FPS Indicator
